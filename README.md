@@ -1,5 +1,8 @@
 # odin-recipes
 
-This is my first README file. I'v created this file for The ODin Project's Reciepe project.
+I've completed the Projec: Recipe.
+In this project
+-I've learned to link webpages & images
+- Create ordered & unordered list
 
-I'll create a project website with html, the project will be about reciepe
+I'm happy with the result, hope to do more in the future.
